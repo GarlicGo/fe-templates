@@ -1,1 +1,1 @@
-# fe-monorepo
+# fe-templates
